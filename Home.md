@@ -32,6 +32,7 @@ An agent asked to "install that tool from GitHub" will happily download an unsig
 | `skills/github-safe-fetch/scripts/scanner.py` | static rules + Kaspersky / Defender integration |
 | `skills/github-safe-fetch/scripts/deps.py` | reads a diff for dependency-manifest changes (added, replaced, loosened, non-official source) |
 | `skills/github-safe-fetch/scripts/vt.py` | optional VirusTotal hash lookup; no upload path exists |
+| `skills/github-safe-fetch/scripts/motw.py` | Mark-of-the-Web on extract/export; reports unsupported instead of faking it |
 | `integrations/` | per-host adapters and the installer |
 | `tests/offline.py` | the network-free half of the smoke test; what CI runs |
 
