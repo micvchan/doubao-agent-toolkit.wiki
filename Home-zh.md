@@ -10,6 +10,7 @@
 
 ## 从这几页看起
 
+- [安装](Install-zh) —— 三种装法，包含一段「让 AI 帮你装」的话。
 - [安全模型](Safety-Model-zh) —— 边界到底划在哪，以及它不是什么。
 - [判定口径](Verdicts-zh) —— `PASS` / `REVIEW` / `BLOCK` 各代表什么，以及各自不承诺什么。
 - [VirusTotal](VirusTotal-zh) —— 可选的哈希查询：默认关、key 自备、只发哈希、永不上传。
@@ -46,3 +47,4 @@ python tests\smoke.py            # 需要能访问 GitHub
 ```
 
 改 `docs/` 再发布到 wiki，不要直接改 wiki 页面——那是生成物。
+

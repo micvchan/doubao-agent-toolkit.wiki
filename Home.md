@@ -10,6 +10,7 @@ Let an AI agent use open source from GitHub **without handing your machine to wh
 
 ## Start here
 
+- [Install](Install) — three ways in, including one prompt that has the AI do it.
 - [Safety model](Safety-Model) — what the boundary actually is, and what it is not.
 - [Verdicts](Verdicts) — `PASS` / `REVIEW` / `BLOCK`, and what each one does not promise.
 - [VirusTotal](VirusTotal) — the optional hash lookup: off by default, your key, hash only, never uploads.
@@ -46,3 +47,4 @@ python tests\smoke.py            # needs GitHub reachability
 ```
 
 Edit `docs/` and publish to the wiki — do not edit wiki pages directly, they are generated.
+

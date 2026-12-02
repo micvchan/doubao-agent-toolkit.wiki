@@ -6,6 +6,7 @@
 
 **English**
 - [Overview](Home)
+- [Install](Install)
 - [Safety model](Safety-Model)
 - [Verdicts](Verdicts)
 - [VirusTotal (optional)](VirusTotal)
@@ -16,6 +17,7 @@
 
 **中文**
 - [总览](Home-zh)
+- [安装](Install-zh)
 - [安全模型](Safety-Model-zh)
 - [判定口径](Verdicts-zh)
 - [VirusTotal（可选）](VirusTotal-zh)
