@@ -13,7 +13,7 @@ Let an AI agent use open source from GitHub **without handing your machine to wh
 - [Safety model](Safety-Model) — what the boundary actually is, and what it is not.
 - [Verdicts](Verdicts) — `PASS` / `REVIEW` / `BLOCK`, and what each one does not promise.
 - [Detection rules](Detection-Rules) — all 23 rules, what they catch, where they produce false positives.
-- [MCP tools](MCP-Tools) — 14 tools, all read-only or quarantine-only, with client setup.
+- [MCP tools](MCP-Tools) — 15 tools, all read-only or quarantine-only, with client setup.
 - [Hosts](Hosts) — eleven adapters, one per host, each using that host's own mechanism.
 - [How we answer issues](Issue-Triage) — what state every issue ends in, and what a reply must contain.
 

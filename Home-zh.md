@@ -13,7 +13,7 @@
 - [安全模型](Safety-Model-zh) —— 边界到底划在哪，以及它不是什么。
 - [判定口径](Verdicts-zh) —— `PASS` / `REVIEW` / `BLOCK` 各代表什么，以及各自不承诺什么。
 - [检测规则](Detection-Rules-zh) —— 23 条规则抓什么、在哪里会误报。
-- [MCP 工具](MCP-Tools-zh) —— 14 个工具，只读或只进隔离区，附客户端配置。
+- [MCP 工具](MCP-Tools-zh) —— 15 个工具，只读或只进隔离区，附客户端配置。
 - [宿主接入](Hosts-zh) —— 十一家，每家只用它自己的机制。
 - [Issue 处理规范](Issue-Triage-zh) —— 每个 issue 必须以什么状态结束，回复里必须有什么。
 
